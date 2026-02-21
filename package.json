@@ -1,0 +1,31 @@
+{
+  "name": "osmosis-ds",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/osmosis-ds.umd.js",
+  "module": "dist/osmosis-ds.es.js",
+  "exports": {
+    ".": {
+      "import": "./dist/osmosis-ds.es.js",
+      "require": "./dist/osmosis-ds.umd.js"
+    },
+    "./style.css": "./dist/osmosis-ds.css"
+  },
+  "files": [
+    "dist",
+    "src/icons",
+    "src/fonts"
+  ],
+  "peerDependencies": {
+    "react": ">=17",
+    "react-dom": ">=17"
+  },
+  "devDependencies": {
+    "vite": "^6",
+    "@vitejs/plugin-react": "^4"
+  },
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite"
+  }
+}
